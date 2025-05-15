@@ -11,3 +11,10 @@ Potential Projects:
 * For what fraction of events did 0,1 or 1+ injections match?
 
 * How successful are we in recovering the parameters - across parameter space, across multiple catalog?
+
+
+Aaron: Look for astronomy papers with useful metrics.
+
+Jonah: Try to suggest punch-line plots for the paper.
+
+All: work with repo and try making some of the diagnostic plots above.
