@@ -12,6 +12,7 @@
 
 * How successful are we in recovering the parameters - across parameter space, across multiple catalog?
 
+## to-do:
 
 Aaron: Look for astronomy papers with useful metrics.
 
