@@ -1,6 +1,8 @@
 May 27
 
-
+* Aaron: look into SNR calculation
+* Think about which credible regions to use.  8d?  2d? 6d?  Maybe remove parameters that aren't helpful, like f-dot
+* Purnima, Sofi: Experiment with making plots and using software tools 
 
 May 15
 ## Potential Plots: 
