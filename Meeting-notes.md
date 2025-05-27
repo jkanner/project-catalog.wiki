@@ -1,3 +1,8 @@
+May 27
+
+
+
+May 15
 ## Potential Plots: 
 
 * What fraction of the candidates fall within 90% of HDR (8-d HDR and 1-d HDRs)
